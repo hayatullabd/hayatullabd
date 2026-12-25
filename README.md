@@ -6,7 +6,7 @@ Web Developer with ~2 years of experience in web development, hosting, server ma
 
 ### About Me
 
-- **Background:** B.Sc. in Computer Science & Engineering, **Uttara University** (CGPA: 3.43)
+- **Background:** B.Sc. in Computer Science & Engineering, **Uttara University**
 - **Work:** Web development, hosting, and server management at **Osmania IT** ([osmaniait.com](https://osmaniait.com))
 - **Currently building:** [AmarChat](https://github.com/hayatullabd/AmarChat) — web app built with Next.js and Brilliant PBX telephony integration
 - **Currently exploring:** Rust-based ports of Laravel for backend systems
